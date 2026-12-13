@@ -1,4 +1,4 @@
--- Written by `python3 turned.py template`; do not edit.  Front view, then turned view: see improved-altars.lua.
+-- The altar art: front view, then turned view (key: "the art" in improved-altars.lua).  The front view is also the mod's graphics/images/improved_altars.png: change both together.
 return {
 {
 "................................",

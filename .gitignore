@@ -1,6 +1,10 @@
-# Only the mod and its tests are in this repository; the drawing work stays local.
+# Only the mod, its tests and its release files are in this repository; the drawing work stays local.
 /*
 !/.gitignore
+!/README.md
 !/mod/
 !/test/
+!/steam/
+!/tools/
+__pycache__/
 .DS_Store

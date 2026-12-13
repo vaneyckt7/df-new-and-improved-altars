@@ -2,8 +2,9 @@
 -- stubs are those of the chairs mod's tests).
 --   lua test/run_tests.lua            from the repository's folder
 --   lua test/run_tests.lua dump [N]   prints the front and turned tile painted with palette.txt's
---                                     colours as hex AABBGGRR (for comparing with the PNGs);
---                                     N: with cloth N (0 = red, the default)
+--                                     colours as hex AABBGGRR; N: with cloth N (0 = red,
+--                                     the default).  The front view with cloth 0 must be
+--                                     mod/graphics/images/improved_altars.png (tools/build_mod.py checks)
 local here = arg[0]:match('^(.*)/[^/]*$') or '.'
 local SCRIPT = here .. '/../mod/scripts_modinstalled/improved-altars.lua'
 

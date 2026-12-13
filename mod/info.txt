@@ -5,7 +5,7 @@
 [EARLIEST_COMPATIBLE_DISPLAYED_VERSION:1.0]
 [AUTHOR:vaneyckt7]
 [NAME:New and Improved Altars]
-[DESCRIPTION:A new altar picture: a stone slab under a cloth, in the colour of its material. From its sheet a built altar can be turned a quarter and given a cloth of any colour: the small banner beside its name opens three sliders (hue, saturation, brightness). Altars in stockpiles, item icons, the build menu and altars still to be built get the new picture too, with the red cloth. Needs DFHack for all of that. A world generated with this mod also draws the new altar by itself (front view, red cloth). Nothing is installed outside the mod folder.]
+[DESCRIPTION:A new altar picture, a stone slab under a cloth in the colour of its material. From its sheet a built altar can be turned a quarter and given a cloth of any colour. The small banner beside its name opens three sliders (hue, saturation, brightness). Altars in stockpiles, item icons and the build menu get the new picture too, with the red cloth. Needs DFHack for all of that. A world generated with this mod also draws the new altar by itself (front view, red cloth).]
 [STEAM_TITLE:New and Improved Altars (new art and rotate, DFHack)]
 [STEAM_TAG:dfhack]
 [STEAM_TAG:graphics]

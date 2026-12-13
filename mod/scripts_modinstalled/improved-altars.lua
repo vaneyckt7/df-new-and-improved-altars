@@ -36,8 +36,7 @@ local DEFAULT, FACINGS, TILE = FRONT, 2, 32
 
 -- ---- the art ----------------------------------------------------------------------------------
 --
--- template.lua (written by `python3 turned.py template`) is two tiles, front view then turned
--- view, each 32 rows of 32 characters:
+-- template.lua is two tiles, front view then turned view, each 32 rows of 32 characters:
 --   0-8  that shade of the material's ramp
 --   a-e  the cloth, dark to light: the shades of the altar's cloth colour, whatever the material
 --   s    the game's drop shadow, half clear

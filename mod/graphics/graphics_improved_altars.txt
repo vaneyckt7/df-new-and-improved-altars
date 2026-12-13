@@ -5,10 +5,18 @@ graphics_improved_altars
 New and Improved Altars: the game's own altar picture, for worlds generated with this mod.
 Same names as the game's (vanilla_items_graphics/graphics/graphics_items.txt and
 vanilla_interface/graphics/graphics_building_icons.txt), so these take their place: the altar
-as an item and as a building, front view with the red cloth, and the build menu's Altar entry.
+as an item and as a building, front view with the red cloth, and the build menu's "Offering place"
+entry.
 The picture is drawn in the game's default colours, so the game gives it the colour of the
-altar's material itself.  Made by `python3 turned.py template`.
+altar's material itself.  The four material lines are needed: without them the game
+keeps its own picture for a built altar and an altar lying on the ground (seen in game).  It is
+the front view of
+scripts_modinstalled/internal/improved-altars/template.lua: change both together.
 
 [TOOL_GRAPHICS:IMPROVED_ALTARS:0:0:ITEM_TOOL_ALTAR]
+	[TOOL_GRAPHICS_WOOD:ALL:IMPROVED_ALTARS:0:0]
+	[TOOL_GRAPHICS_STONE:ALL:IMPROVED_ALTARS:0:0]
+	[TOOL_GRAPHICS_METAL:ALL:IMPROVED_ALTARS:0:0]
+	[TOOL_GRAPHICS_GLASS:ALL:IMPROVED_ALTARS:0:0]
 
 [TILE_GRAPHICS:IMPROVED_ALTARS:0:0:BUILDING_ICON_OFFERING_PLACE]
