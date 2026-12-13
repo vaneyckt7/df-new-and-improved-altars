@@ -1,0 +1,14 @@
+graphics_improved_altars
+
+[OBJECT:GRAPHICS]
+
+New and Improved Altars: the game's own altar picture, for worlds generated with this mod.
+Same names as the game's (vanilla_items_graphics/graphics/graphics_items.txt and
+vanilla_interface/graphics/graphics_building_icons.txt), so these take their place: the altar
+as an item and as a building, front view with the red cloth, and the build menu's Altar entry.
+The picture is drawn in the game's default colours, so the game gives it the colour of the
+altar's material itself.  Made by `python3 turned.py template`.
+
+[TOOL_GRAPHICS:IMPROVED_ALTARS:0:0:ITEM_TOOL_ALTAR]
+
+[TILE_GRAPHICS:IMPROVED_ALTARS:0:0:BUILDING_ICON_OFFERING_PLACE]

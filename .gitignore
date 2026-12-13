@@ -1,0 +1,6 @@
+# Only the mod and its tests are in this repository; the drawing work stays local.
+/*
+!/.gitignore
+!/mod/
+!/test/
+.DS_Store
