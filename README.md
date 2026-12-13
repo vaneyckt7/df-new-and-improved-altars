@@ -77,6 +77,20 @@ the front view, so the game draws the new altar even without DFHack. Tried in a 
 switched off: built altars in five stones and metals, an altar lying on the ground and the build menu's
 button all showed the new altar. (A loose altar in a stockpile was seen with the widget on.) Like any graphics mod added at world generation, it ties that world to the mod.
 
+## Limits
+
+- Only built altars can be turned and recoloured. Altars in stockpiles and the build menu always show the front
+  view with the red cloth.
+- Every colour you try leaves one small texture (4 KB) in memory until the game is closed. The sliders have
+  stops, so this stays bounded.
+- A worn or decorated altar looks like any other.
+- Switching all of DFHack's overlays off at once (`disable overlay`) is not noticed: altars in stockpiles keep
+  the new picture until the world is unloaded.
+- When an altar is taken apart, its few bytes in the save stay.
+- Graphics mode only. The text (ASCII) mode is not supported.
+- Not yet tried in game: an altar planned from the build menu. One planned by script showed no picture at all,
+  with the widget on or off.
+
 ## Files
 
 - `mod/` is the mod folder: `info.txt`, `scripts_modinstalled/improved-altars.lua` (the script),
