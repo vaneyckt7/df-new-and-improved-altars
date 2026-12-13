@@ -1,18 +1,18 @@
-A new picture for altars: a stone slab under a cloth, in the colour of the stone or metal it is made of. Turn any built altar a quarter, and give its cloth any colour you like.
+Give your gods an altar worth kneeling at. An altar that looks like an actual altar, drawn to match the game's own style. Turn any altar sideways to fit your temple, and pick its cloth color from over 5000 shades.
 
 [h2]What it does[/h2]
 [list]
-[*][b]A new altar.[/b] Every altar in your fort gets the new picture, in its own material's colour.
+[*][b]A real altar.[/b] Every altar in your fort gets the new art, drawn to match the game's own style.
 [*][b]Turn it.[/b] Click an altar: the round arrow after its name switches it between the front view and the turned view.
-[*][b]Any cloth colour.[/b] The small banner next to it opens three sliders (Hue, Saturation, Brightness). The altar changes as you set them. "Default red" puts the original cloth back.
+[*][b]Any cloth color.[/b] The small banner next to it opens three sliders (Hue, Saturation, Brightness). The altar changes as you set them. "Default red" puts the original cloth back.
 [*][b]Everywhere.[/b] Altars in stockpiles, item icons and the build menu show the new picture too, with the red cloth.
 [/list]
 
 [h2]Good to know[/h2]
 [list]
-[*]Purely cosmetic. The game has no notion of an altar's facing or cloth, so nothing about your altars or temples changes. Each turned or recoloured altar adds a small DFHack note to your save.
+[*]Purely cosmetic. The game has no notion of an altar's facing or cloth, so nothing about your altars or temples changes. Each turned or recolored altar adds a small DFHack note to your save.
 [*]Works in existing forts. It does not need to be added to a world.
-[*]Added to a new world, it also draws the new altar without DFHack (front view, red cloth). Like any graphics mod, it is then part of that world.
+[*]No DFHack? Add the mod when you create a new world and its altars still get the new art, facing front with the red cloth. Like any graphics mod, it is then part of that world.
 [*]Unsubscribe and every altar looks as it did before. If you generated a world with it, the game also keeps a copy of the mod in data/installed_mods, which DFHack runs too: delete that folder as well.
 [/list]
 

@@ -1,10 +1,12 @@
 # Improved Altars (rotate and assign color), a Dwarf Fortress mod (DFHack)
 
-A DFHack mod for graphics mode. It gives altars a new picture, a stone slab under a cloth, in the colour of the
-material the altar is made of. From the altar's sheet you can turn a built altar a quarter (front view or turned
-view) and give its cloth any colour with three sliders. All of it is cosmetic: the game has no notion of an
-altar's facing or cloth, so nothing about the altar or its temple changes. The save only gains a small DFHack note
-for each altar you turned or recoloured.
+Give your gods an altar worth kneeling at. This DFHack mod for graphics mode gives you an altar that looks like an
+actual altar, drawn to match the game's own style. From the altar's sheet you can turn a built altar sideways
+(front view or turned view) and pick its cloth color from over 5000 shades with three sliders. No DFHack? Add the
+mod when you create a new world and its altars still get the new art, facing front with the red cloth.
+
+All of it is cosmetic: the game has no notion of an altar's facing or cloth, so nothing about the altar or its
+temple changes. The save only gains a small DFHack note for each altar you turned or recolored.
 
 ![Altars in game](steam/preview.png)
 
@@ -30,7 +32,7 @@ unless you still play a world generated with the mod in its mod list. The notes 
 Click a built altar. After its name on the sheet there are two small buttons:
 
 - **Turn** (the round arrow) switches the altar between the front view, the default, and the turned view.
-- **Cloth** (the small banner, drawn in the altar's cloth colour) opens the "Altar cloth" window: Hue, Saturation
+- **Cloth** (the small banner, drawn in the altar's cloth color) opens the "Altar cloth" window: Hue, Saturation
   and Brightness sliders, a "Default red" button and "Done". The altar changes as you set them. Click the banner
   again or "Done" to close the window. It does not pause the game.
 
@@ -53,7 +55,7 @@ From Lua (in the DFHack console, type `lua` first):
 local altars = reqscript('improved-altars')
 altars.set_facing(building_id, 1)   -- 0 front view (the default), 1 turned
 altars.get_facing(building_id)
-altars.set_cloth(building_id, n)    -- 0 the red (the default), 1 to 5184 a colour from the sliders
+altars.set_cloth(building_id, n)    -- 0 the red (the default), 1 to 5184 a color from the sliders
 altars.get_cloth(building_id)
 ```
 
@@ -62,11 +64,11 @@ altars.get_cloth(building_id)
 DFHack lets an overlay widget run after the game has drawn the map into layers of texture numbers and before
 those layers reach the screen. The map widget puts the right texture in the cell of every built altar in view,
 one for each material, facing and cloth. It paints each texture the first time it is needed, from
-`template.lua`, with the shades the game keeps for the material's colour, so every material gets its own altar
-and there is no colour table to maintain.
+`template.lua`, with the shades the game keeps for the material's color, so every material gets its own altar
+and there is no color table to maintain.
 
 For the places the game draws by itself, the altar's item definition holds a list of pictures, one per kind of
-altar shown. While the map widget is on, every entry points at the mod's front view in that colour. The game's
+altar shown. While the map widget is on, every entry points at the mod's front view in that color. The game's
 numbers are put back when the widget is switched off or the world is unloaded. Nothing of this is saved.
 
 Facings and cloths are stored per fort in DFHack site data under the key `improved-altars`, keyed by building
@@ -79,9 +81,9 @@ button all showed the new altar. (A loose altar in a stockpile was seen with the
 
 ## Limits
 
-- Only built altars can be turned and recoloured. Altars in stockpiles and the build menu always show the front
+- Only built altars can be turned and recolored. Altars in stockpiles and the build menu always show the front
   view with the red cloth.
-- Every colour you try leaves one small texture (4 KB) in memory until the game is closed. The sliders have
+- Every color you try leaves one small texture (4 KB) in memory until the game is closed. The sliders have
   stops, so this stays bounded.
 - A worn or decorated altar looks like any other.
 - Switching all of DFHack's overlays off at once (`disable overlay`) is not noticed: altars in stockpiles keep
@@ -103,10 +105,10 @@ button all showed the new altar. (A loose altar in a stockpile was seen with the
 ## The art
 
 The art lives in `template.lua` as text: two tiles, front view then turned view, each 32 rows of 32 characters.
-Digits 0-8 are shades of the material's colour, a-e the cloth from dark to light, `s` the half-clear drop shadow
+Digits 0-8 are shades of the material's color, a-e the cloth from dark to light, `s` the half-clear drop shadow
 and `.` nothing (see "the art" in the script). It was drawn with tools outside this repository. To change it,
 edit `template.lua` and redraw `mod/graphics/images/improved_altars.png` to match. That file is the front view
-painted with the colours in `test/palette.txt`, and `lua test/run_tests.lua dump` prints those pixels. The build
+painted with the colors in `test/palette.txt`, and `lua test/run_tests.lua dump` prints those pixels. The build
 step refuses to run while the two differ.
 
 ## Making a release

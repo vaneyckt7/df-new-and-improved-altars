@@ -9,4 +9,5 @@
 [STEAM_TITLE:Improved Altars (rotate and assign color)]
 [STEAM_TAG:dfhack]
 [STEAM_TAG:graphics]
+[STEAM_TAG:qol]
 [STEAM_KEY_VALUE_TAG:dfhack:required]
