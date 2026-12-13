@@ -5,7 +5,7 @@
 [EARLIEST_COMPATIBLE_DISPLAYED_VERSION:1.0]
 [AUTHOR:vaneyckt7]
 [NAME:Improved Altars (rotate and assign color)]
-[DESCRIPTION:Give your gods an altar worth kneeling at. Every altar becomes a cloth-draped slab in the color of whatever it was made from, so gold glows, obsidian looms and marble gleams. Turn any altar sideways to fit your temple, and dress it in any of over 5000 cloth colors with three sliders, one click from its sheet. Stockpiles, item icons and the build menu show the new altar too. Needs DFHack. A world generated with this mod shows the new altar even without it (front view, red cloth).]
+[DESCRIPTION:Give your gods an altar worth kneeling at. An altar that looks like an actual altar, drawn to match the game's own style. Turn any altar sideways to fit your temple. Pick its cloth color from over 5000 shades with three sliders, one click from its sheet. Stockpiles, item icons and the build menu show the new art too. Needs DFHack. No DFHack? Add the mod when you create a new world and its altars still get the new art, facing front with the red cloth.]
 [STEAM_TITLE:Improved Altars (rotate and assign color)]
 [STEAM_TAG:dfhack]
 [STEAM_TAG:graphics]
