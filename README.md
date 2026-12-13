@@ -15,7 +15,7 @@ temple changes. The save only gains a small DFHack note for each altar you turne
 Needs Dwarf Fortress 53.17 (Steam) with DFHack 53.17-r1, in graphics mode. It was tested only on the Steam
 Windows build of the game running under Wine on macOS. Other versions and platforms are untested.
 
-**From the Steam Workshop** (not published yet): subscribe, then start the game through DFHack and load a fort. DFHack runs scripts
+**From the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855321038):** subscribe, then start the game through DFHack and load a fort. DFHack runs scripts
 straight from the mod's `scripts_modinstalled/` folder, so it works in existing forts and does not have to be
 added to a world.
 
