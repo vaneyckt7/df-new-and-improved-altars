@@ -1,4 +1,4 @@
-# New and Improved Altars for Dwarf Fortress (DFHack)
+# Improved Altars (rotate and assign color), a Dwarf Fortress mod (DFHack)
 
 A DFHack mod for graphics mode. It gives altars a new picture, a stone slab under a cloth, in the colour of the
 material the altar is made of. From the altar's sheet you can turn a built altar a quarter (front view or turned

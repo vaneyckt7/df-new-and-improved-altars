@@ -2,7 +2,7 @@ graphics_improved_altars
 
 [OBJECT:GRAPHICS]
 
-New and Improved Altars: the game's own altar picture, for worlds generated with this mod.
+Improved Altars: the game's own altar picture, for worlds generated with this mod.
 Same names as the game's (vanilla_items_graphics/graphics/graphics_items.txt and
 vanilla_interface/graphics/graphics_building_icons.txt), so these take their place: the altar
 as an item and as a building, front view with the red cloth, and the build menu's "Offering place"
