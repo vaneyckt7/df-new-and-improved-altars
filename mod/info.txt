@@ -11,3 +11,4 @@
 [STEAM_TAG:graphics]
 [STEAM_TAG:qol]
 [STEAM_KEY_VALUE_TAG:dfhack:required]
+[STEAM_FILE_ID:3855321038]
